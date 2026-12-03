@@ -1,0 +1,8 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "origin"]
+	url = https://github.com/Thuhien-2400580/baitapthuchanh_3-12_Linux.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
